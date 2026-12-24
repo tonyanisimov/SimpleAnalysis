@@ -1,0 +1,12 @@
+test_bounds (test_main.TestAnalysis.test_bounds) ... ok
+test_clean (test_main.TestAnalysis.test_clean) ... ok
+test_order (test_main.TestAnalysis.test_order) ... ok
+test_project (test_main.TestAnalysis.test_project) ... ok
+test_rounding (test_main.TestAnalysis.test_rounding) ... ok
+test_small (test_main.TestAnalysis.test_small) ... ok
+test_stats (test_main.TestAnalysis.test_stats) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.477s
+
+OK
